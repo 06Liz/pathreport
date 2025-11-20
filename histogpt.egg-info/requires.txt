@@ -1,0 +1,7 @@
+einops>=0.4
+einops-exts
+openai>=1.14.0
+sacremoses>=0.1.1
+slideio>=2.7.1
+torch>=2.1.0
+transformers==4.38.2
